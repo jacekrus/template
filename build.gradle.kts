@@ -3,7 +3,7 @@ plugins {
     jacoco
     checkstyle
     id("org.springframework.boot") version "4.2.0"
-    id("com.diffplug.spotless") version "7.2.1"
+    id("com.diffplug.spotless") version "8.12.0"
 }
 group = "com.example"
 version = "0.1.0-SNAPSHOT"
