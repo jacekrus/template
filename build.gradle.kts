@@ -31,7 +31,7 @@ dependencies {
     runtimeOnly("org.flywaydb:flyway-database-postgresql")
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("org.springframework.modulith:spring-modulith-starter-test")
-    testImplementation("com.tngtech.archunit:archunit-junit5:1.4.1")
+    testImplementation("com.tngtech.archunit:archunit-junit5:1.5.1")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
     add(integrationTest.implementationConfigurationName, "org.testcontainers:testcontainers-postgresql")
     add(codegen.implementationConfigurationName, boot)
