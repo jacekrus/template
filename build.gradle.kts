@@ -19,7 +19,7 @@ configurations[integrationTest.implementationConfigurationName].extendsFrom(conf
 configurations[integrationTest.runtimeOnlyConfigurationName].extendsFrom(configurations.testRuntimeOnly.get())
 
 dependencies {
-    val boot = platform("org.springframework.boot:spring-boot-dependencies:4.2.0")
+    val boot = platform("org.springframework.boot:spring-boot-dependencies:4.2.1")
     implementation(boot)
     implementation(platform("org.springframework.modulith:spring-modulith-bom:2.2.0"))
     listOf("webmvc", "validation", "jooq", "flyway", "security-oauth2-resource-server", "actuator")
