@@ -19,7 +19,7 @@ jobs:
         run: |
           mkdir -p build/dependency-report
           docker run --rm -v "$PWD/build/libs:/src:ro" -v "$PWD/build/dependency-report:/report" owasp/dependency-check:latest --scan /src --out /report --format HTML --failOnCVSS 8
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: dependency-report
