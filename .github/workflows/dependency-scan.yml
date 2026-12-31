@@ -1,0 +1,26 @@
+name: Dependency scan
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 4 * * 1'
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - run: sh gradlew bootJar
+      - name: Scan packaged dependencies
+        run: |
+          mkdir -p build/dependency-report
+          docker run --rm -v "$PWD/build/libs:/src:ro" -v "$PWD/build/dependency-report:/report" owasp/dependency-check:latest --scan /src --out /report --format HTML --failOnCVSS 8
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dependency-report
+          path: build/dependency-report/

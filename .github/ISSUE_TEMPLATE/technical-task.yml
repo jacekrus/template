@@ -1,0 +1,27 @@
+name: Zadanie techniczne
+description: Stan początkowy i zamierzony rezultat
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: Stan początkowy i zamierzony rezultat
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: Zakres i ograniczenia
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: Kryteria akceptacji
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: Sposób weryfikacji
+    validations:
+      required: true

@@ -1,0 +1,19 @@
+spring:
+  application.name: spring-backend-template
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  mvc.problemdetails.enabled: true
+  modulith.detection-strategy: explicitly-annotated
+  threads.virtual.enabled: true
+management.endpoints.web.exposure.include: health
+springdoc:
+  api-docs.enabled: false
+  swagger-ui.enabled: false
+auth:
+  firebase-project: ${FIREBASE_PROJECT_ID}
+---
+spring.config.activate.on-profile: integration
+auth:
+  firebase-project: demo-luma

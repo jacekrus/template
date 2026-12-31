@@ -1,0 +1,27 @@
+name: Funkcja
+description: Oczekiwane zachowanie
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: Oczekiwane zachowanie
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: Zakres i ograniczenia
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: Kryteria akceptacji
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: Sposób weryfikacji
+    validations:
+      required: true

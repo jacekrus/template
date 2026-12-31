@@ -1,0 +1,27 @@
+name: Błąd
+description: Kroki odtworzenia oraz wynik oczekiwany i rzeczywisty
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: Kroki odtworzenia oraz wynik oczekiwany i rzeczywisty
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: Zakres i ograniczenia
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: Kryteria akceptacji
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: Sposób weryfikacji
+    validations:
+      required: true

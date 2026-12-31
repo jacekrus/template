@@ -1,0 +1,3 @@
+# testing
+
+Zadanie test uruchamia testy jednostkowe i architektoniczne. integrationTest korzysta z losowego portu HTTP i wspólnego dla zestawu, tymczasowego PostgreSQL. Domyślnie bazę startuje Testcontainers. Opcjonalnie dla testów i generowania jOOQ można przekazać TEMPLATE_DISPOSABLE_JDBC_URL, TEMPLATE_DISPOSABLE_DB_USER oraz TEMPLATE_DISPOSABLE_DB_PASSWORD do własnej jednorazowej bazy. Te zadania stosują migracje i zapisują dane. Używaj osobnej bazy przeznaczonej do usunięcia po zakończeniu. check uruchamia oba zestawy, Spotless i Checkstyle. Raporty HTML są w build/reports/tests; jacocoTestReport generuje pokrycie szybkich testów.

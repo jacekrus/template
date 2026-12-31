@@ -1,0 +1,9 @@
+.gradle/
+build/
+.local/
+.env
+.idea/
+*.iml
+.classpath
+.project
+.settings/

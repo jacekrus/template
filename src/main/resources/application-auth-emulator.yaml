@@ -1,0 +1,7 @@
+# Local test identities must never touch normal application data.
+server.address: 127.0.0.1
+spring:
+  datasource.hikari.schema: auth_emulator
+  flyway:
+    schemas: auth_emulator
+    default-schema: auth_emulator
